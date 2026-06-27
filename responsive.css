@@ -1,0 +1,76 @@
+/* =========================================================
+   VoiceBridge — Responsive Stylesheet
+   Mobile-first breakpoints layered on top of style.css
+   ========================================================= */
+
+/* ===== Large desktops ===== */
+@media (min-width: 1400px){
+  .container{ max-width: 1240px; }
+}
+
+/* ===== Tablets / small desktops ===== */
+@media (max-width: 991.98px){
+  .navbar-collapse{
+    background: var(--bg-secondary);
+    border-radius: var(--radius-md);
+    padding: 1rem;
+    margin-top: 0.75rem;
+    border: 1px solid var(--glass-border);
+  }
+  .nav-item{ width:100%; }
+  .nav-link{ padding: 0.65rem 1rem !important; }
+  .theme-toggle{ margin-top: 0.5rem; }
+
+  .hero-section{ padding-top: 7rem; text-align:center; }
+  .hero-cta{ justify-content:center; }
+  .hero-trust{ justify-content:center; }
+  .hero-illustration{ max-width: 360px; }
+
+  .timeline::before{ display:none; }
+  .timeline{ flex-direction:column; align-items:center; }
+  .timeline-item{ max-width: 320px; }
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 767.98px){
+  .section{ padding: 4rem 0; }
+  .hero-section{ min-height:auto; padding: 6.5rem 0 3rem; }
+  .hero-title{ font-size: 2rem; }
+  .hero-subtitle{ font-size:1rem; margin-left:auto; margin-right:auto; }
+  .hero-trust{ gap: 1.5rem !important; }
+
+  .glass-card{ padding: 1.5rem; }
+  .demo-card{ padding: 1.5rem; }
+  .contact-form{ padding: 1.5rem; }
+
+  .stat-box h3{ font-size: 1.8rem; }
+
+  #backToTop{
+    right: 1.25rem;
+    bottom: 1.25rem;
+    width:42px; height:42px;
+  }
+
+  .footer{ text-align:center; }
+  .footer .col-lg-4, .footer .col-lg-2{ text-align:center; }
+  .social-icons{ justify-content:center; }
+}
+
+/* ===== Small phones ===== */
+@media (max-width: 420px){
+  .hero-title{ font-size: 1.7rem; }
+  .btn-gradient, .btn-outline-glow, .btn-ghost{
+    width:100%;
+    justify-content:center;
+  }
+  .hero-cta{ flex-direction:column; }
+  .demo-controls{ flex-direction:column; }
+  .demo-controls .btn-gradient,
+  .demo-controls .btn-outline-glow,
+  .demo-controls .btn-ghost{ width:100%; }
+}
+
+/* ===== Print (basic safety) ===== */
+@media print{
+  #mainNav, #backToTop, .hero-bg-glow{ display:none !important; }
+}

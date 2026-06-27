@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VoiceBridge | Speech-to-Text Tools for Differently-Abled Learners</title>
+  <meta name="description" content="VoiceBridge helps deaf, hard-of-hearing, speech-impaired, dyslexic and physically disabled learners discover the best speech-to-text and live-captioning tools.">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link href="css/style.css" rel="stylesheet">
+  <link href="css/responsive.css" rel="stylesheet">
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎙️</text></svg>">
+</head>
+<body data-theme="dark">
+
+  <!-- Skip to content link for accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar navbar-expand-lg fixed-top" id="mainNav" aria-label="Primary navigation">
+    <div class="container">
+      <a class="navbar-brand" href="#home">
+        <span class="brand-icon" aria-hidden="true"><i class="bi bi-soundwave"></i></span>
+        <span class="brand-text">Voice<span class="text-gradient">Bridge</span></span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+        aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-1" id="navList">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+          <li class="nav-item"><a class="nav-link" href="#tools">Tools</a></li>
+          <li class="nav-item"><a class="nav-link" href="#demo">Demo</a></li>
+          <li class="nav-item"><a class="nav-link" href="#resources">Resources</a></li>
+          <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-lg-2">
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark mode" aria-pressed="false">
+              <i class="bi bi-sun-fill" id="themeIcon"></i>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main-content">
+
+  <!-- ===================== HERO ===================== -->
+  <header class="hero-section" id="home">
+    <div class="hero-bg-glow" aria-hidden="true"></div>
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6 hero-text" data-aos>
+          <p class="eyebrow"><i class="bi bi-stars"></i> Accessible Learning, Amplified</p>
+          <h1 class="hero-title">
+            Turning <span class="text-gradient">Speech</span> Into a Bridge for
+            <span class="typing-wrap"><span id="typingText" class="text-gradient"></span><span class="cursor" aria-hidden="true">|</span></span>
+          </h1>
+          <p class="hero-subtitle">
+            VoiceBridge curates the best speech-to-text and live-captioning tools so deaf, hard-of-hearing,
+            speech-impaired, dyslexic, and physically disabled learners can read, write and participate without barriers.
+          </p>
+          <div class="hero-cta d-flex flex-wrap gap-3">
+            <a href="#demo" class="btn btn-gradient btn-lg">
+              <i class="bi bi-mic-fill"></i> Try Live Demo
+            </a>
+            <a href="#tools" class="btn btn-outline-glow btn-lg">
+              Explore Tools <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+          <div class="hero-trust d-flex flex-wrap gap-4 mt-4">
+            <div><strong>6+</strong><span>Tools Reviewed</span></div>
+            <div><strong>99%</strong><span>WCAG Friendly</span></div>
+            <div><strong>24/7</strong><span>Free Access</span></div>
+          </div>
+        </div>
+
+        <div class="col-lg-6 mt-5 mt-lg-0 text-center">
+          <!-- Animated accessibility illustration (pure SVG, no external assets) -->
+          <svg class="hero-illustration" viewBox="0 0 480 480" role="img" aria-label="Animated illustration of a person speaking into a microphone with sound waves converting into text">
+            <defs>
+              <linearGradient id="glowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#3B82F6"/>
+                <stop offset="100%" stop-color="#06B6D4"/>
+              </linearGradient>
+            </defs>
+            <circle cx="240" cy="240" r="190" fill="url(#glowGrad)" opacity="0.08">
+              <animate attributeName="r" values="180;200;180" dur="4s" repeatCount="indefinite"/>
+            </circle>
+            <circle cx="240" cy="240" r="140" fill="none" stroke="url(#glowGrad)" stroke-width="1.5" opacity="0.4" class="pulse-ring"/>
+            <!-- Mic body -->
+            <rect x="205" y="140" width="70" height="120" rx="35" fill="url(#glowGrad)"/>
+            <rect x="225" y="255" width="30" height="40" rx="6" fill="#1E293B"/>
+            <path d="M165 220 a75 75 0 0 0 150 0" stroke="url(#glowGrad)" stroke-width="8" fill="none" stroke-linecap="round"/>
+            <line x1="240" y1="295" x2="240" y2="330" stroke="url(#glowGrad)" stroke-width="8" stroke-linecap="round"/>
+            <line x1="205" y1="330" x2="275" y2="330" stroke="url(#glowGrad)" stroke-width="8" stroke-linecap="round"/>
+            <!-- Sound waves -->
+            <g class="sound-waves" stroke="#06B6D4" stroke-width="4" fill="none" stroke-linecap="round">
+              <path d="M120 200 q-15 20 0 40"><animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/></path>
+              <path d="M95 190 q-30 30 0 60"><animate attributeName="opacity" values="0.6;0.1;0.6" dur="1.6s" begin="0.3s" repeatCount="indefinite"/></path>
+              <path d="M360 200 q15 20 0 40"><animate attributeName="opacity" values="1;0.2;1" dur="1.6s" repeatCount="indefinite"/></path>
+              <path d="M385 190 q30 30 0 60"><animate attributeName="opacity" values="0.6;0.1;0.6" dur="1.6s" begin="0.3s" repeatCount="indefinite"/></path>
+            </g>
+            <!-- Floating text chips -->
+            <g class="text-chips" font-family="monospace" font-size="14" fill="#F8FAFC">
+              <g class="chip-float-1"><rect x="60" y="80" width="86" height="28" rx="14" fill="#1E293B" stroke="#3B82F6"/><text x="75" y="99">"Hello!"</text></g>
+              <g class="chip-float-2"><rect x="330" y="100" width="96" height="28" rx="14" fill="#1E293B" stroke="#06B6D4"/><text x="345" y="119">caption ✓</text></g>
+              <g class="chip-float-3"><rect x="300" y="350" width="110" height="28" rx="14" fill="#1E293B" stroke="#3B82F6"/><text x="313" y="369">live text...</text></g>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-indicator" aria-label="Scroll to About section"><i class="bi bi-chevron-down"></i></a>
+  </header>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-heading text-center">
+        <p class="eyebrow justify-content-center"><i class="bi bi-info-circle"></i> About the Technology</p>
+        <h2>What Is Speech-to-Text, and Why It Matters</h2>
+        <p class="section-sub">
+          Speech-to-text (STT) technology converts spoken language into written text in real time using
+          automatic speech recognition (ASR) and AI language models. For differently-abled learners,
+          it removes barriers that traditional classrooms and content were never designed to handle.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="glass-card benefit-card h-100">
+            <div class="icon-badge"><i class="bi bi-ear-fill"></i></div>
+            <h3>Deaf &amp; Hard-of-Hearing</h3>
+            <p>Live captions and transcripts give full access to lectures, videos and conversations without relying on lip-reading or interpreters alone.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="glass-card benefit-card h-100">
+            <div class="icon-badge"><i class="bi bi-chat-dots-fill"></i></div>
+            <h3>Speech-Impaired</h3>
+            <p>Voice-typing tools allow alternative input methods and adaptive recognition trained on varied speech patterns to communicate confidently.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="glass-card benefit-card h-100">
+            <div class="icon-badge"><i class="bi bi-book-half"></i></div>
+            <h3>Dyslexic Learners</h3>
+            <p>Converting speech to text reduces the writing burden, letting students focus on ideas instead of spelling and motor-heavy handwriting.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="glass-card benefit-card h-100">
+            <div class="icon-badge"><i class="bi bi-universal-access-circle"></i></div>
+            <h3>Physically Disabled</h3>
+            <p>Hands-free dictation enables note-taking, essay writing and navigation for learners with limited mobility or motor-control challenges.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FEATURES ===================== -->
+  <section class="section section-alt" id="features">
+    <div class="container">
+      <div class="section-heading text-center">
+        <p class="eyebrow justify-content-center"><i class="bi bi-grid-1x2-fill"></i> Capabilities</p>
+        <h2>Features That Make a Difference</h2>
+        <p class="section-sub">Every great speech-to-text tool shares a common core. Here's what to look for.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Feature Card Template x6 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="glass-card feature-card h-100">
+            <div class="feature-icon"><i class="bi bi-lightning-charge-fill"></i></div>
+            <h3>Real-time Recognition</h3>
+            <p>Words appear on screen as they're spoken, with minimal lag, so learners never lose the thread of a conversation.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="glass-card feature-card h-100">
+            <div class="feature-icon"><i class="bi bi-badge-cc-fill"></i></div>
+            <h3>Live Captions</h3>
+            <p>On-device or cloud captioning overlays text on audio and video content, even offline on supported devices.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="glass-card feature-card h-100">
+            <div class="feature-icon"><i class="bi bi-cpu-fill"></i></div>
+            <h3>AI Accuracy</h3>
+            <p>Modern neural ASR models adapt to accents, background noise and speech patterns for higher transcription accuracy.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="glass-card feature-card h-100">
+            <div class="feature-icon"><i class="bi bi-translate"></i></div>
+            <h3>Multi-language Support</h3>
+            <p>Dozens of languages and dialects are supported, helping multilingual classrooms and global learners alike.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="glass-card feature-card h-100">
+            <div class="feature-icon"><i class="bi bi-phone-fill"></i></div>
+            <h3>Mobile Friendly</h3>
+            <p>Native apps and responsive web tools mean dictation and captioning work just as well on a phone as a laptop.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="glass-card feature-card h-100">
+            <div class="feature-icon"><i class="bi bi-universal-access"></i></div>
+            <h3>Built-in Accessibility</h3>
+            <p>Screen-reader support, keyboard shortcuts and high-contrast UIs are baked into the best STT tools by design.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TOOLS ===================== -->
+  <section class="section" id="tools">
+    <div class="container">
+      <div class="section-heading text-center">
+        <p class="eyebrow justify-content-center"><i class="bi bi-tools"></i> Comparison</p>
+        <h2>Popular Speech-to-Text Tools</h2>
+        <p class="section-sub">A curated look at the tools learners and educators rely on every day.</p>
+      </div>
+
+      <div class="row g-4" id="toolsGrid">
+
+        <div class="col-md-6 col-lg-4">
+          <div class="glass-card tool-card h-100">
+            <div class="tool-card-top">
+              <div class="tool-logo" style="background:linear-gradient(135deg,#3B82F6,#06B6D4)"><i class="bi bi-record-circle"></i></div>
+              <span class="badge-pill badge-free">Free</span>
+            </div>
+            <h3>Google Live Transcribe</h3>
+            <p>Real-time captions for in-person conversations, ideal for deaf and hard-of-hearing users on Android.</p>
+            <span class="platform-tag"><i class="bi bi-android2"></i> Android</span>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="glass-card tool-card h-100">
+            <div class="tool-card-top">
+              <div class="tool-logo" style="background:linear-gradient(135deg,#06B6D4,#3B82F6)"><i class="bi bi-mic"></i></div>
+              <span class="badge-pill badge-free">Free</span>
+            </div>
+            <h3>Google Docs Voice Typing</h3>
+            <p>Dictate essays and notes directly into Google Docs hands-free, with simple voice commands for punctuation.</p>
+            <span class="platform-tag"><i class="bi bi-browser-chrome"></i> Web</span>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="glass-card tool-card h-100">
+            <div class="tool-card-top">
+              <div class="tool-logo" style="background:linear-gradient(135deg,#3B82F6,#1E293B)"><i class="bi bi-keyboard"></i></div>
+              <span class="badge-pill badge-free">Free</span>
+            </div>
+            <h3>Microsoft Dictate</h3>
+            <p>Built into Word and Office apps, converting speech into formatted documents with auto-punctuation.</p>
+            <span class="platform-tag"><i class="bi bi-windows"></i> Windows · Web</span>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="glass-card tool-card h-100">
+            <div class="tool-card-top">
+              <div class="tool-logo" style="background:linear-gradient(135deg,#06B6D4,#1E293B)"><i class="bi bi-soundwave"></i></div>
+              <span class="badge-pill badge-paid">Free + Paid</span>
+            </div>
+            <h3>Otter.ai</h3>
+            <p>Transcribes lectures and meetings with speaker labels, summaries and searchable transcripts.</p>
+            <span class="platform-tag"><i class="bi bi-globe2"></i> Web · iOS · Android</span>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="glass-card tool-card h-100">
+            <div class="tool-card-top">
+              <div class="tool-logo" style="background:linear-gradient(135deg,#3B82F6,#06B6D4)"><i class="bi bi-stars"></i></div>
+              <span class="badge-pill badge-paid">Free + Paid</span>
+            </div>
+            <h3>Microsoft Copilot Voice</h3>
+            <p>AI-assisted voice interaction that transcribes and summarizes speech, plus answers questions hands-free.</p>
+            <span class="platform-tag"><i class="bi bi-windows"></i> Windows · Web</span>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="glass-card tool-card h-100">
+            <div class="tool-card-top">
+              <div class="tool-logo" style="background:linear-gradient(135deg,#1E293B,#3B82F6)"><i class="bi bi-apple"></i></div>
+              <span class="badge-pill badge-free">Free</span>
+            </div>
+            <h3>Apple Live Captions</h3>
+            <p>System-wide live captions across iPhone, iPad and Mac for any audio playing on the device.</p>
+            <span class="platform-tag"><i class="bi bi-apple"></i> iOS · macOS</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== HOW IT WORKS ===================== -->
+  <section class="section section-alt" id="how-it-works">
+    <div class="container">
+      <div class="section-heading text-center">
+        <p class="eyebrow justify-content-center"><i class="bi bi-diagram-3-fill"></i> The Pipeline</p>
+        <h2>How Speech-to-Text Works</h2>
+        <p class="section-sub">Five steps turn a spoken word into readable, accessible text in milliseconds.</p>
+      </div>
+
+      <div class="timeline" id="timeline">
+        <div class="timeline-item">
+          <div class="timeline-icon"><i class="bi bi-mic-fill"></i></div>
+          <h4>Speak</h4>
+          <p>The learner speaks naturally into a microphone — no special phrasing required.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-icon"><i class="bi bi-soundwave"></i></div>
+          <h4>Capture</h4>
+          <p>The device's microphone captures the raw audio waveform in real time.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-icon"><i class="bi bi-cpu-fill"></i></div>
+          <h4>AI Processing</h4>
+          <p>Neural ASR models analyze phonemes, context and grammar to interpret meaning.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-icon"><i class="bi bi-arrow-left-right"></i></div>
+          <h4>Convert</h4>
+          <p>The interpreted speech is converted into punctuated, formatted text.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-icon"><i class="bi bi-display"></i></div>
+          <h4>Display</h4>
+          <p>Text appears instantly as captions, a document, or a screen-reader-friendly output.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== STATISTICS ===================== -->
+  <section class="section stats-section" id="stats">
+    <div class="container">
+      <div class="row g-4 text-center">
+        <div class="col-6 col-lg-3">
+          <div class="stat-box">
+            <h3><span class="counter" data-target="430">0</span><span>M+</span></h3>
+            <p>People worldwide with disabling hearing loss</p>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="stat-box">
+            <h3><span class="counter" data-target="95">0</span><span>%</span></h3>
+            <p>Top-tier speech recognition accuracy today</p>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="stat-box">
+            <h3><span class="counter" data-target="100">0</span><span>+</span></h3>
+            <p>Languages supported across leading STT tools</p>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="stat-box">
+            <h3><span class="counter" data-target="1">0</span><span>B+</span></h3>
+            <p>People globally living with some disability</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ACCESSIBILITY ===================== -->
+  <section class="section" id="accessibility">
+    <div class="container">
+      <div class="section-heading text-center">
+        <p class="eyebrow justify-content-center"><i class="bi bi-universal-access-circle"></i> Inclusive by Design</p>
+        <h2>Built for Everyone, Without Exception</h2>
+        <p class="section-sub">VoiceBridge itself follows the accessibility standards it teaches about.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="glass-card a11y-card h-100">
+            <i class="bi bi-keyboard"></i>
+            <h4>Keyboard Navigation</h4>
+            <p>Every interactive element is reachable and operable using Tab, Shift+Tab, Enter and Space.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="glass-card a11y-card h-100">
+            <i class="bi bi-volume-up-fill"></i>
+            <h4>Screen Reader Support</h4>
+            <p>Semantic HTML5 landmarks and descriptive labels let screen readers narrate the page accurately.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="glass-card a11y-card h-100">
+            <i class="bi bi-tags-fill"></i>
+            <h4>ARIA Labels</h4>
+            <p>ARIA roles and attributes describe icons, regions and live regions for assistive technology.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="glass-card a11y-card h-100">
+            <i class="bi bi-circle-half"></i>
+            <h4>High Contrast</h4>
+            <p>Color combinations meet WCAG AA contrast ratios, with a light mode available on demand.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="glass-card a11y-card h-100">
+            <i class="bi bi-type"></i>
+            <h4>Font Resize</h4>
+            <p>Text scales cleanly with browser zoom and OS-level font-size settings without breaking layout.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <div class="glass-card a11y-card h-100">
+            <i class="bi bi-motion"></i>
+            <h4>Reduced Motion</h4>
+            <p>Animations respect <code>prefers-reduced-motion</code> so motion-sensitive users browse comfortably.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== LIVE DEMO ===================== -->
+  <section class="section section-alt" id="demo">
+    <div class="container">
+      <div class="section-heading text-center">
+        <p class="eyebrow justify-content-center"><i class="bi bi-broadcast"></i> Try It Yourself</p>
+        <h2>Live Speech-to-Text Demo</h2>
+        <p class="section-sub">Powered by the Web Speech API, running entirely in your browser. Nothing is sent to a server.</p>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="glass-card demo-card">
+            <div id="browserWarning" class="browser-warning" role="alert" hidden>
+              <i class="bi bi-exclamation-triangle-fill"></i>
+              Your browser doesn't support the Web Speech API. Please try the latest Google Chrome or Microsoft Edge.
+            </div>
+
+            <div class="demo-output-wrap">
+              <label for="demoOutput" class="form-label small text-muted">Live Transcript</label>
+              <div id="demoOutput" class="demo-output" tabindex="0" role="textbox" aria-multiline="true"
+                   aria-live="polite" aria-label="Live speech-to-text transcript output">
+                <span class="placeholder-text">Click "Start Listening" and begin speaking — your words will appear here in real time…</span>
+              </div>
+            </div>
+
+            <div class="demo-controls d-flex flex-wrap gap-3 justify-content-center mt-4">
+              <button class="btn btn-gradient" id="startBtn">
+                <i class="bi bi-mic-fill"></i> Start Listening
+              </button>
+              <button class="btn btn-outline-glow" id="stopBtn" disabled>
+                <i class="bi bi-stop-fill"></i> Stop
+              </button>
+              <button class="btn btn-ghost" id="clearBtn">
+                <i class="bi bi-trash3"></i> Clear
+              </button>
+            </div>
+
+            <div class="demo-status mt-3 text-center" id="demoStatus" aria-live="polite">
+              <span class="status-dot"></span> Idle — microphone not active
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== RESOURCES ===================== -->
+  <section class="section" id="resources">
+    <div class="container">
+      <div class="section-heading text-center">
+        <p class="eyebrow justify-content-center"><i class="bi bi-journal-bookmark-fill"></i> Keep Learning</p>
+        <h2>Educational Resources</h2>
+        <p class="section-sub">Guides and references to go deeper into assistive speech technology.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="glass-card resource-card h-100">
+            <i class="bi bi-mortarboard-fill"></i>
+            <h4>Beginner's Guide to STT</h4>
+            <p>A plain-language introduction to how speech recognition technology works.</p>
+            <a href="#" class="resource-link">Read guide <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="glass-card resource-card h-100">
+            <i class="bi bi-file-earmark-text-fill"></i>
+            <h4>WCAG Quick Reference</h4>
+            <p>Key Web Content Accessibility Guidelines every educator and developer should know.</p>
+            <a href="#" class="resource-link">Read guide <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="glass-card resource-card h-100">
+            <i class="bi bi-easel2-fill"></i>
+            <h4>Classroom Toolkit</h4>
+            <p>Practical strategies for teachers integrating speech-to-text into lesson plans.</p>
+            <a href="#" class="resource-link">Read guide <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="glass-card resource-card h-100">
+            <i class="bi bi-people-fill"></i>
+            <h4>Community Stories</h4>
+            <p>Real accounts from learners who use speech-to-text every day to study and work.</p>
+            <a href="#" class="resource-link">Read guide <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TESTIMONIALS ===================== -->
+  <section class="section section-alt" id="testimonials">
+    <div class="container">
+      <div class="section-heading text-center">
+        <p class="eyebrow justify-content-center"><i class="bi bi-chat-quote-fill"></i> Voices</p>
+        <h2>What Learners Are Saying</h2>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="glass-card testimonial-card h-100">
+            <i class="bi bi-quote quote-icon"></i>
+            <p>"Live captions changed how I attend lectures. I no longer miss what the professor says when I look down to take notes."</p>
+            <div class="testimonial-author">
+              <div class="avatar-circle">RK</div>
+              <div><strong>Riya K.</strong><span>Hard-of-hearing student</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="glass-card testimonial-card h-100">
+            <i class="bi bi-quote quote-icon"></i>
+            <p>"Voice typing means I can finish assignments without my hand cramping. It gave me back hours every week."</p>
+            <div class="testimonial-author">
+              <div class="avatar-circle">AM</div>
+              <div><strong>Aarav M.</strong><span>Learner with motor disability</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="glass-card testimonial-card h-100">
+            <i class="bi bi-quote quote-icon"></i>
+            <p>"Dictating my essays instead of typing helped me focus on ideas instead of spelling. My grades genuinely improved."</p>
+            <div class="testimonial-author">
+              <div class="avatar-circle">SN</div>
+              <div><strong>Sara N.</strong><span>Dyslexic learner</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FAQ ===================== -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-heading text-center">
+        <p class="eyebrow justify-content-center"><i class="bi bi-question-circle-fill"></i> Common Questions</p>
+        <h2>Frequently Asked Questions</h2>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="faq-accordion" id="faqAccordion">
+
+            <div class="faq-item glass-card">
+              <button class="faq-question" aria-expanded="false" aria-controls="faq1">
+                <span>Is speech-to-text technology free to use?</span>
+                <i class="bi bi-plus-lg"></i>
+              </button>
+              <div class="faq-answer" id="faq1">
+                <p>Many excellent tools — like Google Live Transcribe, Google Docs Voice Typing and Apple Live Captions — are completely free. Others, like Otter.ai, offer free tiers with optional paid upgrades for longer transcripts.</p>
+              </div>
+            </div>
+
+            <div class="faq-item glass-card">
+              <button class="faq-question" aria-expanded="false" aria-controls="faq2">
+                <span>How accurate is speech recognition today?</span>
+                <i class="bi bi-plus-lg"></i>
+              </button>
+              <div class="faq-answer" id="faq2">
+                <p>Leading AI-powered tools regularly achieve over 90–95% accuracy in quiet environments with clear speech, though accents, background noise and technical vocabulary can affect results.</p>
+              </div>
+            </div>
+
+            <div class="faq-item glass-card">
+              <button class="faq-question" aria-expanded="false" aria-controls="faq3">
+                <span>Does the live demo on this site store my voice data?</span>
+                <i class="bi bi-plus-lg"></i>
+              </button>
+              <div class="faq-answer" id="faq3">
+                <p>No. The demo uses your browser's built-in Web Speech API. Audio is processed by your browser/OS and never uploaded to or stored on any VoiceBridge server.</p>
+              </div>
+            </div>
+
+            <div class="faq-item glass-card">
+              <button class="faq-question" aria-expanded="false" aria-controls="faq4">
+                <span>Which browsers support the Web Speech API?</span>
+                <i class="bi bi-plus-lg"></i>
+              </button>
+              <div class="faq-answer" id="faq4">
+                <p>Google Chrome and Microsoft Edge currently offer the most reliable support for the SpeechRecognition interface. Safari and Firefox support is limited or experimental.</p>
+              </div>
+            </div>
+
+            <div class="faq-item glass-card">
+              <button class="faq-question" aria-expanded="false" aria-controls="faq5">
+                <span>Can speech-to-text replace a sign language interpreter?</span>
+                <i class="bi bi-plus-lg"></i>
+              </button>
+              <div class="faq-answer" id="faq5">
+                <p>Not entirely. Captions are a powerful complement, but interpreters convey tone, emotion and culture that captions can't fully replicate. Many deaf users benefit most when both are available.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <div class="section-heading text-center">
+        <p class="eyebrow justify-content-center"><i class="bi bi-envelope-fill"></i> Get in Touch</p>
+        <h2>Have Questions or Feedback?</h2>
+        <p class="section-sub">We'd love to hear from learners, educators and accessibility advocates alike.</p>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-7">
+          <form class="glass-card contact-form" id="contactForm" novalidate>
+
+            <div class="mb-3">
+              <label for="name" class="form-label">Full Name</label>
+              <input type="text" class="form-control" id="name" name="name" required aria-describedby="nameError">
+              <div class="invalid-feedback" id="nameError">Please enter your name.</div>
+            </div>
+
+            <div class="mb-3">
+              <label for="email" class="form-label">Email Address</label>
+              <input type="email" class="form-control" id="email" name="email" required aria-describedby="emailError">
+              <div class="invalid-feedback" id="emailError">Please enter a valid email address.</div>
+            </div>
+
+            <div class="mb-3">
+              <label for="subject" class="form-label">Subject</label>
+              <input type="text" class="form-control" id="subject" name="subject" required aria-describedby="subjectError">
+              <div class="invalid-feedback" id="subjectError">Please enter a subject.</div>
+            </div>
+
+            <div class="mb-3">
+              <label for="message" class="form-label">Message</label>
+              <textarea class="form-control" id="message" name="message" rows="5" required aria-describedby="messageError"></textarea>
+              <div class="invalid-feedback" id="messageError">Please enter a message (minimum 10 characters).</div>
+            </div>
+
+            <button type="submit" class="btn btn-gradient btn-lg w-100">
+              <i class="bi bi-send-fill"></i> Send Message
+            </button>
+
+            <div class="form-success mt-3" id="formSuccess" role="status" hidden>
+              <i class="bi bi-check-circle-fill"></i> Thanks! Your message has been received.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <a class="navbar-brand" href="#home">
+            <span class="brand-icon" aria-hidden="true"><i class="bi bi-soundwave"></i></span>
+            <span class="brand-text">Voice<span class="text-gradient">Bridge</span></span>
+          </a>
+          <p class="footer-tagline">Making speech-to-text knowledge accessible to every learner, everywhere.</p>
+          <div class="social-icons d-flex gap-2">
+            <a href="#" aria-label="Follow VoiceBridge on Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" aria-label="Follow VoiceBridge on LinkedIn"><i class="bi bi-linkedin"></i></a>
+            <a href="#" aria-label="Follow VoiceBridge on YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="#" aria-label="Follow VoiceBridge on GitHub"><i class="bi bi-github"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-6">
+          <h5>Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#tools">Tools</a></li>
+            <li><a href="#demo">Demo</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-6">
+          <h5>Resources</h5>
+          <ul class="footer-links">
+            <li><a href="#resources">Guides</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#testimonials">Stories</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4">
+          <h5>Policies</h5>
+          <ul class="footer-links">
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Accessibility Statement</a></li>
+            <li><a href="#">Terms of Use</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <hr>
+      <div class="d-flex flex-wrap justify-content-between align-items-center">
+        <p class="mb-0">&copy; 2026 VoiceBridge. Built for accessible learning.</p>
+        <p class="mb-0">Made with <i class="bi bi-heart-fill text-danger"></i> using HTML, CSS &amp; JavaScript</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button id="backToTop" aria-label="Back to top">
+    <i class="bi bi-arrow-up"></i>
+  </button>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom JS -->
+  <script src="js/script.js"></script>
+  <script src="js/speech.js"></script>
+</body>
+</html>
